@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://yfq7wi7bbbv4"]
+
+[ext_resource type="Script" uid="uid://ds4qtb61vn6re" path="res://line_edit.gd" id="1_gjrfs"]
+
+[node name="LineEdit" type="LineEdit" unique_id=1436677615]
+offset_left = 1.0
+offset_top = 26.0
+offset_right = 269.0
+offset_bottom = 83.0
+placeholder_text = "Enter Text.."
+clear_button_enabled = true
+script = ExtResource("1_gjrfs")
+
+[connection signal="text_submitted" from="." to="." method="_on_text_submitted"]
